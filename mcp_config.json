@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "multies": {
+      "url": "https://multies.si/api/v1/mcp"
+    }
+  }
+}

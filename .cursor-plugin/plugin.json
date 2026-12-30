@@ -1,0 +1,16 @@
+{
+  "name": "multies",
+  "displayName": "Multies",
+  "version": "1.0.0",
+  "description": "Connect Cursor to Multies for custom-domain business email, shared inboxes, tasks, projects, docs, chat, CRM, meetings, invoices, and human-approved AI agent inboxes.",
+  "author": {
+    "name": "Fintex Australia Pty Ltd",
+    "email": "contact@fintex.au",
+    "url": "https://multies.si"
+  },
+  "homepage": "https://multies.si",
+  "repository": "https://github.com/MaisySen/multies-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}

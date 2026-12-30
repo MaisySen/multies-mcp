@@ -1,0 +1,11 @@
+{
+  "name": "multies",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to Multies for custom-domain business email, tasks, projects, docs, chat, contacts, meetings, invoices, and human-approved AI agent inboxes.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "multies": {
+      "httpUrl": "https://multies.si/api/v1/mcp"
+    }
+  }
+}

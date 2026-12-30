@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "multies",
+  "displayName": "Multies",
+  "version": "1.0.0",
+  "description": "All-in-one small-business workspace: custom-domain email, shared inboxes, tasks, projects, docs, chat, CRM, meetings, and human-approved AI agent inboxes.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show me what is overdue or waiting in my Multies workspace today",
+    "Search my Multies tasks and docs for our onboarding checklist",
+    "List my active Multies projects and open triage items"
+  ],
+  "author": {
+    "name": "Fintex Australia Pty Ltd",
+    "email": "contact@fintex.au",
+    "url": "https://multies.si"
+  },
+  "homepage": "https://multies.si",
+  "repository": "https://github.com/MaisySen/multies-mcp",
+  "license": "MIT",
+  "keywords": [
+    "multies",
+    "email",
+    "tasks",
+    "projects",
+    "docs",
+    "crm",
+    "mcp",
+    "workspace"
+  ]
+}
